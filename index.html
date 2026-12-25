@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lake at Dusk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#556373;color:white;font:14px system-ui;overflow:hidden;user-select:none}canvas{display:block;cursor:grab}canvas:active{cursor:grabbing}
+main{position:absolute;inset:0;pointer-events:none;text-shadow:0 2px 8px #15243877;background:linear-gradient(#26344955,transparent 19%,transparent 76%,#071d2d77);transition:opacity .4s}
+header,nav,footer,aside,button,section,span{display:flex;align-items:center}header,footer{position:absolute;left:3.2%;right:3.2%;justify-content:space-between}header{top:3.7%;justify-content:flex-end}footer{bottom:4%}
+svg{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round;width:20px;height:20px}
+nav{gap:10px}button,aside,article{background:#10242f75;backdrop-filter:blur(16px);border:1px solid #ffffff52;color:white}button{pointer-events:auto;cursor:pointer;justify-content:center;border-radius:100%;width:43px;height:43px}button:hover{background:#ffffff42}
+aside{gap:10px;padding:13px 21px;border-radius:28px;font-size:13px;white-space:nowrap}kbd{font:12px Arial;padding:4px 6px;border-radius:5px;background:#ffffff19;border:1px solid #ffffff65}i{height:14px;border-left:1px solid #ffffff55;margin:0 5px}section{gap:10px;letter-spacing:1px}article{position:absolute;right:3.2%;top:calc(5% + 57px);border-radius:18px;padding:18px 25px;background:#102336aa;line-height:2.3;pointer-events:auto} [hidden]{display:none} .hide{opacity:0}.hide *{pointer-events:none}
+@media(max-width:935px){footer{flex-direction:column;gap:12px}aside{transform:scale(.85)}}
+#loading{position:fixed;inset:0;z-index:4;display:grid;place-items:center;font:15px Georgia;letter-spacing:1.4px;background:linear-gradient(#384c67,#cca090 60%,#375a62)}
+</style>
+<body><div id="loading" role="status">Loading scenery…</div><main><header>
+<nav><button id="sound" title="Ambient sound"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="waves" d="M16 10l5 5m0-5-5 5"/></svg></button><button id="help" title="Controls"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3q-1 .4-1 2m0 3v.2"/></svg></button><button id="full" title="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button></nav></header>
+<article hidden><strong>Exploration controls</strong><br>Click to capture the mouse or drag to look around.<br>W A S D &nbsp; Move &nbsp; · &nbsp; Shift &nbsp; Speed up<br>Space &nbsp; Rise &nbsp; · &nbsp; Ctrl &nbsp; Descend<br>F &nbsp; Switch between flight and walking<br>1 Lake &nbsp; · &nbsp; 2 Trail &nbsp; · &nbsp; 3 Chalet &nbsp; · &nbsp; 4 Clouds<br>R &nbsp; Return to the lake &nbsp; · &nbsp; H &nbsp; Hide controls<br>Esc &nbsp; Release the mouse</article>
+<footer><section><svg viewBox="0 0 24 24"><path d="M3 11 22 3l-8 19-3-8z"/></svg><label>Flying</label><i></i><output>8 m</output></section>
+<aside><kbd>W A S D</kbd>Move<i></i><kbd>Space</kbd><kbd>Ctrl</kbd>Up / Down<i></i><kbd>F</kbd><em style="font-style:normal">Walk</em><i></i><kbd>1–4</kbd>Views<i></i><kbd>H</kbd>Hide</aside></footer></main>
+<script type="module" src="/main.ts"></script></body></html>
